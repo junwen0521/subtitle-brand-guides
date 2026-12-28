@@ -152,3 +152,11 @@ table{min-width:520px}
 @media print{.siteheader,footer,.cta,.skip,.breadcrumbs{display:none}body{background:white}.wrap{width:100%}}
 
 @media(min-width:901px){.hero{max-width:none}.hero h1{max-width:1050px}.hero .lead{max-width:900px}}
+/* Related sites */
+.cross-site{margin:48px 0 24px;padding:28px;background:#edf1e7;border:1px solid #d5dfcf;border-radius:16px;color:#29362f}
+.cross-site h2{margin-top:0;font-size:1.5rem}
+.cross-site ul{display:flex;flex-wrap:wrap;gap:10px 28px;padding:0;margin:16px 0 0;list-style:none}
+.cross-site li{margin:0}
+.cross-site a{color:#245d4b;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.cross-site{padding:20px;margin-top:32px}.cross-site ul{flex-direction:column}}
+
