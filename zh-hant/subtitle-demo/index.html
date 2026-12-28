@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>免費字幕時間調整與 SRT、WebVTT 轉換工具 | 字幕與品牌工作室</title>
+<meta name="description" content="免費調整、轉換並檢查最多十條純文字字幕。你的檔案只會留在瀏覽器中。">
+<meta name="author" content="Zhang Jun Wen">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#173f35">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<link rel="canonical" href="https://junwen0521.github.io/subtitle-brand-guides/zh-hant/subtitle-demo/">
+<link rel="alternate" hreflang="en" href="https://junwen0521.github.io/subtitle-brand-guides/subtitle-demo/"><link rel="alternate" hreflang="zh-Hant" href="https://junwen0521.github.io/subtitle-brand-guides/zh-hant/subtitle-demo/"><link rel="alternate" hreflang="zh-Hans" href="https://junwen0521.github.io/subtitle-brand-guides/zh-hans/subtitle-demo/"><link rel="alternate" hreflang="x-default" href="https://junwen0521.github.io/subtitle-brand-guides/subtitle-demo/">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="字幕與品牌工作室">
+<meta property="og:title" content="免費字幕時間調整與 SRT、WebVTT 轉換工具 | 字幕與品牌工作室">
+<meta property="og:description" content="免費調整、轉換並檢查最多十條純文字字幕。你的檔案只會留在瀏覽器中。">
+<meta property="og:url" content="https://junwen0521.github.io/subtitle-brand-guides/zh-hant/subtitle-demo/">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:image" content="https://junwen0521.github.io/subtitle-brand-guides/assets/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Subtitle &amp; Brand Workshop — CaptionSync Studio &amp; BrandKit Studio">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="免費字幕時間調整與 SRT、WebVTT 轉換工具 | 字幕與品牌工作室">
+<meta name="twitter:description" content="免費調整、轉換並檢查最多十條純文字字幕。你的檔案只會留在瀏覽器中。">
+<meta name="twitter:image" content="https://junwen0521.github.io/subtitle-brand-guides/assets/social-card.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "免費字幕時間調整與 SRT、WebVTT 轉換工具", "description": "免費調整、轉換並檢查最多十條純文字字幕。你的檔案只會留在瀏覽器中。", "url": "https://junwen0521.github.io/subtitle-brand-guides/zh-hant/subtitle-demo/", "inLanguage": "zh-Hant", "applicationCategory": "MultimediaApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Zhang Jun Wen", "url": "https://junwen0521.itch.io/"}}</script>
+<script src="../../assets/demo.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至主要內容</a>
+<header class="siteheader"><div class="wrap headerinner">
+<a class="logo" href="../"><span class="logomark" aria-hidden="true">S/B</span>字幕與品牌工作室</a>
+<nav class="mainnav" aria-label="主要導覽"><a href="./">字幕試用</a><a href="../brand-demo/">品牌試用</a><a href="../guides/">指南</a></nav>
+<nav class="languages" aria-label="選擇語言"><a href="../../subtitle-demo/" lang="en" hreflang="en" data-lang="en">English</a><a href="./" lang="zh-Hant" hreflang="zh-Hant" data-lang="zh-hant" aria-current="true">繁體中文</a><a href="../../zh-hans/subtitle-demo/" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh-hans">简体中文</a></nav>
+</div></header>
+<main id="main" class="wrap"><nav class="breadcrumbs" aria-label="頁面路徑"><a href="../">首頁</a><span aria-hidden="true">/</span><span aria-current="page">免費字幕時間調整與 SRT、WebVTT 轉換工具</span></nav><section class="pagehead"><span class="eyebrow">CaptionSync Studio</span><h1>免費字幕時間調整與 SRT、WebVTT 轉換工具</h1><p class="lead">免費調整、轉換並檢查最多十條純文字字幕。你的檔案只會留在瀏覽器中。</p></section><section class="tool" aria-label="免費字幕試用工具">
+<div class="toolhead"><div><span class="badge">免費試用</span><p>最多 10 條字幕 · 一次一個檔案 · 在你的裝置上處理</p></div><button type="button" class="secondary" id="sub-sample">還原範例</button></div>
+<div class="controls">
+<label>開啟字幕檔案<input id="sub-file" type="file" accept=".srt,.vtt"></label>
+<label>時間偏移（秒）<input id="sub-offset" type="number" step="0.001" min="-86400" max="86400" value="0" aria-describedby="offset-help"></label>
+<label>輸出格式<select id="sub-format"><option value="vtt">WebVTT (.vtt)</option><option value="srt">SRT (.srt)</option></select></label>
+<label>閱讀速度上限（字元／秒）<input id="sub-threshold" type="number" min="1" max="100" step="1" value="9"></label>
+</div>
+<p id="offset-help" class="small muted">正值會延後字幕，負值會提前顯示字幕。偏移量一律套用至原始輸入內容，不會重複累加。</p>
+<div class="grid two editors">
+<label>輸入：貼上或編輯 SRT／WebVTT<textarea id="sub-input" spellcheck="false" rows="15">1
+00:00:01,000 --&gt; 00:00:04,000
+市場在日出前就開門了。
+
+2
+00:00:04,500 --&gt; 00:00:07,500
+我們帶來了新鮮麵包和熱茶。
+
+3
+00:00:07,000 --&gt; 00:00:10,000
+來看看我們今天做了什麼。
+
+4
+00:00:10,500 --&gt; 00:00:11,500
+這句字幕包含太多文字，觀眾很難在這麼短的時間內讀完。
+</textarea></label>
+<label>輸出預覽<textarea id="sub-output" spellcheck="false" rows="15" readonly></textarea></label>
+</div>
+<div class="actions"><p id="sub-status" class="status" role="status" aria-live="polite"></p><button type="button" id="sub-download">下載字幕</button></div>
+<h2 class="checktitle">字幕檢查</h2><ol id="sub-checks" class="checks"></ol>
+<noscript><p>請啟用 JavaScript 以使用此試用工具。</p></noscript>
+</section><script id="demo-data" type="application/json">{"kind": "subtitle", "sample": "1\n00:00:01,000 --\u003e 00:00:04,000\n市場在日出前就開門了。\n\n2\n00:00:04,500 --\u003e 00:00:07,500\n我們帶來了新鮮麵包和熱茶。\n\n3\n00:00:07,000 --\u003e 00:00:10,000\n來看看我們今天做了什麼。\n\n4\n00:00:10,500 --\u003e 00:00:11,500\n這句字幕包含太多文字，觀眾很難在這麼短的時間內讀完。\n", "threshold": 9, "text": {"badTime": "時間戳記包含無效的數值。", "tooLarge": "檔案太大，無法使用免費試用版處理。請使用最多 10 條字幕的短檔案。", "empty": "請輸入或開啟字幕檔案。", "unsupported": "此試用版只支援純文字字幕，不支援格式、定位、註解或進階 WebVTT 區塊。", "tooMany": "免費試用版最多接受 10 條字幕。這次沒有匯出任何字幕；較長的檔案請使用完整版。", "badBlock": "無法讀取第 {0} 個字幕區塊。請檢查編號、時間戳記與空行。", "badDuration": "第 {0} 條字幕的結束時間必須晚於開始時間。", "unsorted": "字幕必須依時間先後排列。", "badOffset": "請輸入介於 -86400 與 86400 秒之間的偏移量。", "badThreshold": "請輸入介於 1 與 100 之間的閱讀速度標準。", "negative": "這個偏移量會讓字幕早於零秒。請減少提前的時間。", "emptyCue": "空白字幕", "overlap": "與前面的字幕重疊", "fast": "閱讀速度過快", "cue": "字幕 {0}", "speed": "每秒 {0} 個字元", "noIssues": "未發現問題", "ready": "已準備好 {0} 條字幕。有警告的字幕：{1} 條。", "genericError": "發生錯誤，請檢查輸入內容後再試一次。", "badFile": "請選擇 .srt 或 .vtt 檔案。", "badEncoding": "檔案不是有效的 UTF-8 編碼。請另存為 UTF-8 後再試一次。", "fileRetry": "請開啟其他檔案、編輯輸入內容，或還原範例以繼續。"}}</script><p class="muted">範例中刻意放入了重疊字幕和閱讀速度過快的字幕，你可以編輯輸入內容來修正。請使用 UTF-8 純文字檔案；試用版不支援 ASS、進階格式或雙語檔案合併。</p><section><h2>免費試用版與完整版</h2><div class="tablewrap"><table><thead><tr><th scope="col">功能</th><th scope="col">免費試用版</th><th scope="col">CaptionSync Studio</th></tr></thead><tbody><tr><td>輸入</td><td>一個 UTF-8 SRT 或 WebVTT 檔案，最多 10 條字幕</td><td>SRT、WebVTT 與 ASS；每批最多 100 個檔案</td></tr><tr><td>時間與編輯</td><td>編輯原始文字，並套用單一固定偏移</td><td>拆分、合併、復原、兩點同步與影格率轉換</td></tr><tr><td>檢查</td><td>重疊、空白字幕與閱讀速度檢查</td><td>可調整的品質檢查、自動修正與本機影片預覽</td></tr><tr><td>語言與匯出</td><td>匯出單軌 SRT 與 WebVTT</td><td>合併兩個字幕檔；匯出 SRT、WebVTT、ASS、TXT 與專案檔案</td></tr></tbody></table></div></section><aside class="cta"><div><span class="eyebrow">完整離線版</span><h2>準備好處理完整影片了嗎？</h2><p>CaptionSync Studio 提供雙語字幕合併、兩點同步、ASS 支援、影片預覽，以及最多 100 個檔案的批次處理。這是手動編輯工具，不會自動轉錄音訊或翻譯文字。</p><p class="small">一次買斷。可在瀏覽器中離線使用。</p></div><div><a class="button" href="https://wuyoung.gumroad.com/l/captionsync-studio" rel="noopener">購買 CaptionSync Studio — US$7.99</a></div></aside><section><h2>相關指南</h2><div class="grid guides"><article class="card"><span class="eyebrow">字幕指南</span><h3><a href="../guides/fix-subtitle-timing/">字幕不同步怎麼辦？修正 SRT 字幕時間的方法</a></h3><p>判斷字幕是太早、太晚，還是逐漸偏移，並在保留原始檔案的情況下修正固定的時間差。</p><a href="../guides/fix-subtitle-timing/" class="textlink">閱讀指南 →</a></article><article class="card"><span class="eyebrow">字幕指南</span><h3><a href="../guides/convert-srt-to-webvtt/">如何將 SRT 字幕轉換成 WebVTT</a></h3><p>了解 SRT 與 WebVTT 的差異，轉換短字幕檔，並排除常見的播放與編碼問題。</p><a href="../guides/convert-srt-to-webvtt/" class="textlink">閱讀指南 →</a></article><article class="card"><span class="eyebrow">字幕指南</span><h3><a href="../guides/make-bilingual-subtitles/">如何製作清楚易讀的雙語字幕</a></h3><p>準備、對齊並檢查同一條字幕軌中的兩種語言，提供英文與中文字幕的實用建議。</p><a href="../guides/make-bilingual-subtitles/" class="textlink">閱讀指南 →</a></article><article class="card"><span class="eyebrow">字幕指南</span><h3><a href="../guides/subtitle-readability/">如何檢查字幕閱讀速度、換行與時間重疊</a></h3><p>透過簡單的檢查流程，找出消失太快、換行不自然或與下一條時間重疊的字幕。</p><a href="../guides/subtitle-readability/" class="textlink">閱讀指南 →</a></article></div></section></main>
+<footer><div class="wrap footerinner"><div><strong>字幕與品牌工作室</strong><p>作者：<a href="https://junwen0521.itch.io/">Zhang Jun Wen</a></p><p>試用工具在本機執行，不會上傳或儲存輸入內容。</p></div>
+<nav aria-label="頁尾導覽"><a href="../">首頁</a><a href="./">字幕試用</a><a href="../brand-demo/">品牌試用</a><a href="../guides/">指南</a><a class="" href="https://wuyoung.gumroad.com/l/captionsync-studio" rel="noopener">CaptionSync Studio</a><a class="" href="https://wuyoung.gumroad.com/l/brandkit-studio" rel="noopener">BrandKit Studio</a></nav>
+</div></footer>
+</body></html>
